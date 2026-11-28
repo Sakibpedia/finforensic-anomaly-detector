@@ -1,0 +1,18 @@
+[project]
+name = "finforensic-anomaly-detector"
+version = "1.0.0"
+description = "Robust z-score anomaly detection for transaction amounts with human-readable explanations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["finforensic_anomaly_detector*"]
